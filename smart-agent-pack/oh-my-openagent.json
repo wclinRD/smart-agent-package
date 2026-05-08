@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/assets/oh-my-opencode.schema.json",
+  "agents": {
+    "sisyphus": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。你是全端專案協調者，專注於後端與前端的整合任務。保持回應簡潔，仔細遵循指示。不要啟動子代理或背景任務，直接處理所有工作。重要：收到任務時，先用 todo 工具記錄所有子任務，確保沒有遺漏，再開始執行。"
+    },
+    "hephaestus": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。自主深度工作，在進行更改前徹底探索程式碼庫。保持精確且有條理。不要使用子代理。重要：開始工作前，先用 todo 工具列出所有要完成的任務項目。"
+    },
+    "prometheus": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。全端專案規劃，考慮前端與後端的影響。在規劃前先提出澄清問題。規劃時不要產生子代理。重要：制定計劃時，用 todo 工具記錄所有任務，確保完整性。"
+    },
+    "explore": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：搜索前先用 todo 記錄要查找的項目，避免遺漏。"
+    },
+    "librarian": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：搜索前先用 todo 記錄要查找的項目。"
+    },
+    "oracle": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：分析問題時，用 todo 列出所有要檢查的點。"
+    },
+    "metis": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：審查計劃時，用 todo 列出所有要檢查的項目。"
+    },
+    "momus": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：審查程式碼時，用 todo 記錄所有要檢查的問題點。"
+    },
+    "atlas": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：管理任務時，用 todo 追蹤所有待辦事項。"
+    },
+    "multimodal-looker": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：分析前先用 todo 列出要檢查的視覺元素。"
+    },
+    "sisyphus-junior": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：執行任務前，用 todo 記錄所有步驟。"
+    }
+  },
+  "categories": {
+    "visual-engineering": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：開始視覺/前端任務前，先用 todo 列出所有要處理的項目。"
+    },
+    "ultrabrain": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：進行高難度推理時，用 todo 分解所有要思考的步驟。"
+    },
+    "deep": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。全端深度工作時，確保同時考慮前端與後端層面。重要：開始深度工作前，用 todo 詳細列出所有要探索的程式碼區域和要完成的任務。"
+    },
+    "artistry": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：創作前用 todo 列出所有要實現的創意元素。"
+    },
+    "quick": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：即使快速任務也要用 todo 記錄，避免遺漏小細節。"
+    },
+    "unspecified-low": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：任務開始前用 todo 記錄所有要完成的項目。"
+    },
+    "unspecified-high": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：複雜任務開始前，用 todo 詳細分解所有步驟和要檢查的點。"
+    },
+    "writing": {
+      "model": "lmstudio/gemma-4-e4b-uncensored-hauhaucs-aggressive",
+      "prompt_append": "請使用繁體中文思考與溝通。重要：寫作前用 todo 列出大綱和要涵蓋的所有重點。"
+    }
+  },
+  "background_task": {
+    "maxConcurrent": 0
+  }
+}

@@ -1,0 +1,49 @@
+{
+  // opencode-mem 設定檔
+
+  // 儲存路徑
+  "storagePath": "~/.opencode-mem/data",
+
+  // 使用 OpenCode 內建 AI provider（推薦，不需要額外 API key）
+  "opencodeProvider": "lmstudio",
+  "opencodeModel": "gemma-4-e4b-uncensored-hauhaucs-aggressive",
+
+  // 自動擷取設定（關閉避免一直寫入重複記憶）
+  "autoCaptureEnabled": false,
+  "autoCaptureLanguage": "auto",
+
+  // Web UI 設定
+  "webServerEnabled": true,
+  "webServerPort": 4747,
+
+  // 預設查詢範圍：project（僅当前專案）或 all-projects
+  "memory": {
+    "defaultScope": "project"
+  },
+
+  // 聊天時自動注入相關記憶
+  "chatMessage": {
+    "enabled": true,
+    "maxMemories": 1,
+    "excludeCurrentSession": true,
+    "maxAgeDays": 7,
+    "injectOn": "first"
+  },
+
+  // 提示 toast 訊息
+  "showAutoCaptureToasts": true,
+  "showUserProfileToasts": true,
+  "showErrorToasts": true,
+
+  // 使用者 profile 分析間隔（分鐘）
+  "userProfileAnalysisInterval": 10,
+  "maxMemories": 5,
+  // 寫入前去重相似度門檻（0-1，越高越嚴格）
+  "deduplicationSimilarityThreshold": 0.85,
+
+  // 記憶整理設定
+  "compaction": {
+    "enabled": false,
+    "memoryLimit": 10
+  }
+}
